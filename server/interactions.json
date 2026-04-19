@@ -1,0 +1,27 @@
+[
+    {
+        "contactName": "Sarah Chen",
+        "date": "2023-09-10",
+        "text": "Discussed the Enterprise dashboard rollout. Sarah emphasized they need real-time analytics, not just static reports. We promised to deliver a technical deep-dive and a revised pricing sheet by next Tuesday."
+    },
+    {
+        "contactName": "Sarah Chen",
+        "date": "2023-09-15",
+        "text": "Quick sync. Sarah liked the early wireframes but the security team is blocking progress until we provide the SOC 2 report. No timeline given by them yet."
+    },
+    {
+        "contactName": "Sarah Chen",
+        "date": "2023-10-01",
+        "text": "Sarah mentioned maybe bringing the VP of Eng into the loop to bypass the internal security blockers. We need to prepare a technical architectural diagram."
+    },
+    {
+        "contactName": "Mike Johnson",
+        "date": "2023-10-05",
+        "text": "Initial discovery call. Mike is looking for a CRM solution that integrates deeply with Slack. Mentioned budget is around $50k/year."
+    },
+    {
+        "contactName": "Mike Johnson",
+        "date": "2023-10-15",
+        "text": "Follow-up demo. Mike loved the Slack integration but wants a discount. Promised to get back to him with a 10% off proposal."
+    }
+]
